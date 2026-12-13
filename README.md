@@ -55,6 +55,7 @@ I am now building on that base. I am studying for CCNA and I am enrolled on Harv
 - [home-network-setup](https://github.com/harrison-nwaonicha/home-network-setup) - A secure home network design using WPA3, VLANs, access control lists and VPN access.
 - [qa-test-case-samples](https://github.com/harrison-nwaonicha/qa-test-case-samples) - Sample manual test cases and a defect report template. Clearly labelled practice work.
 - [it-support-troubleshooting-guide](https://github.com/harrison-nwaonicha/it-support-troubleshooting-guide) - Practical checks for printer, VPN, account and network problems.
+- [Why It Broke](https://www.youtube.com/channel/UCCNhUX2IMbRKbkiAjrO6gEw) - short videos explaining why websites, apps and computers break.
 
 ## Contact
 
