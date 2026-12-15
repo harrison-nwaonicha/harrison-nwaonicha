@@ -8,7 +8,7 @@ Based in Doncaster, UK. I help teams ship reliable software and keep people conn
 
 I work in QA testing and IT support. I bring a calm, methodical approach to finding faults, reporting them clearly and helping users get back to work.
 
-My background covers manual testing, Windows support, Active Directory, VPN access, remote support and day to day networking. I hold a BSc in Computer Engineering and I am CompTIA Network+ certified.
+My background covers manual testing, Windows support, Active Directory, VPN access, remote support and day to day networking. I hold a Bachelor's degree in Electrical and Computer Engineering and I am CompTIA Network+ certified.
 
 I am now building on that base. I am studying for CCNA and I am enrolled on Harvard CS50x.
 
@@ -45,7 +45,7 @@ I am now building on that base. I am studying for CCNA and I am enrolled on Harv
 
 ## Education and learning
 
-- **BSc Computer Engineering.** Kwara State University, 2022.
+- **Bachelor's degree in Electrical and Computer Engineering.** Kwara State University, 2022.
 - **CompTIA Network+.** Certified.
 - **CCNA.** Currently studying.
 - **Harvard CS50x.** Currently enrolled.
