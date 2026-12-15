@@ -49,6 +49,7 @@ I am now building on that base. I am studying for CCNA and I am enrolled on Harv
 - **CompTIA Network+.** Certified.
 - **CCNA.** Currently studying.
 - **Harvard CS50x.** Currently enrolled.
+- - Cybersecurity Training & Digital Trust Certificate of Attendance, South Yorkshire Black Tech Expo, June 2026.
 
 ## Featured projects
 
