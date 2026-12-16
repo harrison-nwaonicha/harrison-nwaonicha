@@ -10,7 +10,7 @@ I work in QA testing and IT support. I bring a calm, methodical approach to find
 
 My background covers manual testing, Windows support, Active Directory, VPN access, remote support and day to day networking. I hold a Bachelor's degree in Electrical and Computer Engineering and I am CompTIA Network+ certified.
 
-I am now building on that base. I am studying for CCNA and I am enrolled on Harvard CS50x.
+I am now building on that base. CCNA course completed. I am enrolled on Harvard CS50x.
 
 ## Skills
 
@@ -47,16 +47,23 @@ I am now building on that base. I am studying for CCNA and I am enrolled on Harv
 
 - **Bachelor's degree in Electrical and Computer Engineering.** Kwara State University, 2022.
 - **CompTIA Network+.** Certified.
-- **CCNA.** Currently studying.
-- **Harvard CS50x.** Currently enrolled.
-- Cybersecurity Training & Digital Trust Certificate of Attendance, South Yorkshire Black Tech Expo, June 2026.
+- **CCNA course completed.**
+- **Harvard CS50x.** Enrolled.
+- Cybersecurity Training & Digital Trust Certificate of Attendance, South Yorkshire Black Tech Expo, June 2026
+
+## Recent enrolments
+
+- OpenLearn, The Open University: Data analysis: visualisations in Excel — Enrolled
+- OpenLearn, The Open University: Data analysis: hypothesis testing — Enrolled
+- Cisco Networking Academy: Introduction to Data Analytics Essentials — Enrolled
+- Kaggle Learn: Data Visualization — Ready to start (Legacy course)
 
 ## Featured projects
 
 - [home-network-setup](https://github.com/harrison-nwaonicha/home-network-setup) - A secure home network design using WPA3, VLANs, access control lists and VPN access.
 - [qa-test-case-samples](https://github.com/harrison-nwaonicha/qa-test-case-samples) - Sample manual test cases and a defect report template. Clearly labelled practice work.
 - [it-support-troubleshooting-guide](https://github.com/harrison-nwaonicha/it-support-troubleshooting-guide) - Practical checks for printer, VPN, account and network problems.
-- [Why It Broke](https://www.youtube.com/channel/UCCNhUX2IMbRKbkiAjrO6gEw) - short videos explaining why websites, apps and computers break.
+- [Why It Broke](https://www.youtube.com/channel/UCCNhUX2IMbRKbkiAjrO6gEw) – short videos explaining why websites, apps and computers break.
 
 ## Contact
 
