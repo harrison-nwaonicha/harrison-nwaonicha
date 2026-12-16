@@ -50,6 +50,7 @@ I am now building on that base. CCNA course completed. I am enrolled on Harvard 
 - **CCNA course completed.**
 - **Harvard CS50x.** Enrolled.
 - Cybersecurity Training & Digital Trust Certificate of Attendance, South Yorkshire Black Tech Expo, June 2026
+- A levels: Mathematics A, Physics A and Chemistry A
 
 ## Recent enrolments
 
