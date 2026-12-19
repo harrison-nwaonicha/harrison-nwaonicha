@@ -1,7 +1,25 @@
-Hi, I’m Harrison — an IT support professional and QA tester in Doncaster, UK.
+# `harrison@lab:~$ whoami`
 
-I like untangling tech problems, explaining fixes without jargon, and checking that software behaves as expected. My experience spans hands-on user support, Windows and network troubleshooting, and structured manual testing.
+**Harrison Nwaonicha** · IT Support · QA · Builder
 
-I build practical side projects to learn by doing. One example is [Visual Website Bug Detector](https://github.com/harrison-nwaonicha/visual-website-bug-detector), a local Python tool that compares screenshots and produces visual QA reports. It uses pixel-based methods, not AI; I’ve documented its limits and what remains untested.
+```console
+$ printf "status: learning, testing, shipping\\n"
+learning, testing, shipping
+```
 
-I hold CompTIA Network+ and a First Class Honours degree in Electrical and Computer Engineering. I’m currently building my Linux skills and am open to UK IT support and QA roles, including hybrid or remote.
+## SYSTEM PROFILE
+- IT support: user troubleshooting, Windows and networking.
+- QA: structured manual testing and visual comparison.
+- Python: building practical tools for software testing.
+- Linux: actively developing my skills.
+
+## PROJECTS
+- [Pipeline](https://github.com/harrison-nwaonicha/job-application-tracker) — job-search tracking and CV-building workspace.
+- [Visual Website Bug Detector](https://github.com/harrison-nwaonicha/visual-website-bug-detector) — local Python tool for comparing website screenshots and producing visual QA reports.
+
+## CERTIFICATIONS & EDUCATION
+- CompTIA Network+
+- First Class Honours, Electrical & Computer Engineering
+
+## CURRENT STATUS
+Open to UK IT support and QA roles, including hybrid or remote.
